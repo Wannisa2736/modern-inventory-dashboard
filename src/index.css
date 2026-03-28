@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* แถม: ตั้งค่าพื้นหลังให้สวยเหมือนในรูป */
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  font-family: sans-serif;
+}
